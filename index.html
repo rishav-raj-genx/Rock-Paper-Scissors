@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Client-side Rock Paper Scissors browser game featuring live round score tracking, choice breakdown, and instant reset." />
     <title>Rock Paper Scissors</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%2338bdf8'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%230f172a'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
@@ -12,9 +14,9 @@
       <p class="subtitle">Choose your move and play against the computer.</p>
 
       <div class="choices">
-        <button class="choice-btn" data-choice="rock">Rock</button>
-        <button class="choice-btn" data-choice="paper">Paper</button>
-        <button class="choice-btn" data-choice="scissors">Scissors</button>
+        <button type="button" class="choice-btn" data-choice="rock">Rock</button>
+        <button type="button" class="choice-btn" data-choice="paper">Paper</button>
+        <button type="button" class="choice-btn" data-choice="scissors">Scissors</button>
       </div>
 
       <div class="scoreboard">
@@ -39,16 +41,16 @@
 
       <div class="selected-moves">
         <div class="move-card">
-          <h3>You picked</h3>
+          <h2>You picked</h2>
           <p id="player-choice">-</p>
         </div>
         <div class="move-card">
-          <h3>Computer picked</h3>
+          <h2>Computer picked</h2>
           <p id="computer-choice">-</p>
         </div>
       </div>
 
-      <button id="reset-btn" class="reset-btn">Reset Scores</button>
+      <button type="button" id="reset-btn" class="reset-btn">Reset Scores</button>
     </main>
 
     <script src="index.js"></script>
